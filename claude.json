@@ -61,7 +61,7 @@
       "Bash(ps:*)",
       "Bash(kill:*)",
       "Bash(pkill:*)",
-      "Bash(./scripts/*:*)",
+      "Bash(./scripts/*)",
       "Bash(./setup:*)",
       "Skill(working-with-authentication)",
       "Skill(working-with-kuali-authorization)",
@@ -157,6 +157,7 @@
       "Working"
     ]
   },
+  "maxProseWidth": 100,
   "effortLevel": "high",
   "tui": "fullscreen",
   "editorMode": "vim",
@@ -164,6 +165,5 @@
   "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
-  "voiceEnabled": true,
-  "maxProseWidth": 100
+  "voiceEnabled": true
 }
