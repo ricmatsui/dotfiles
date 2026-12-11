@@ -31,7 +31,7 @@ set autoindent
 " Custom spell file
 set spellfile=~/synced/Projects/vim/spell/en.utf-8.add
 
-nnoremap <leader>t 1z=
+nnoremap <leader>s 1z=
 
 autocmd BufRead,BufNewFile *.md setlocal spell
 
@@ -76,6 +76,9 @@ nnoremap <silent> } :keepjumps normal! }<CR>
 " Add counted line motions to the jumplist so <c-o> returns
 nnoremap <expr> j (v:count > 1 ? "m'" . v:count : '') . 'j'
 nnoremap <expr> k (v:count > 1 ? "m'" . v:count : '') . 'k'
+
+" Map <c-i> to itself so it doesn't fall back to buffer <Tab> maps (vimwiki)
+nnoremap <c-i> <c-i>
 
 " Highlight current line, map toggle for current column highlight
 " \ch - Toggle column highlight

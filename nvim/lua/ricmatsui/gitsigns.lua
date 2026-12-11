@@ -16,6 +16,9 @@ require('gitsigns').setup {
         map('n', ']c', "&diff ? ']c' : '<cmd>Gitsigns next_hunk<CR>'", {expr=true})
         map('n', '[c', "&diff ? '[c' : '<cmd>Gitsigns prev_hunk<CR>'", {expr=true})
 
+        map('n', '<leader>hs', ':Gitsigns stage_hunk<CR>')
+        map('v', '<leader>hs', ':Gitsigns stage_hunk<CR>')
+
         map('n', '<leader>hr', ':Gitsigns reset_hunk<CR>')
         map('v', '<leader>hr', ':Gitsigns reset_hunk<CR>')
     end
