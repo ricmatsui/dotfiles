@@ -135,6 +135,7 @@ cask "git-credential-manager"
 cask "godot"
 # Run Install.pkg after installing
 cask "gpg-suite-no-mail"
+cask "hammerspoon"
 cask "imageoptim"
 cask "inkscape"
 cask "intellij-idea-ce"
