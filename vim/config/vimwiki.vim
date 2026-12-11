@@ -1,11 +1,3 @@
-let g:vimwiki_list = [
-            \     {
-            \         'path': '~/synced/Wiki',
-            \         'syntax': 'markdown',
-            \         'ext': '.md'
-            \     }
-            \ ]
-
 let g:vimwiki_hl_cb_checked = 1
 let g:vimwiki_listsyms = ' .X'
 let g:vimwiki_key_mappings = {
