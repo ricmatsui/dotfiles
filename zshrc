@@ -171,7 +171,15 @@ alias vi='nvim'
 export LESS="-R -X"
 
 alias icat="kitty +kitten icat"
-alias ssh="kitty +kitten ssh"
+
+# Use the kitty ssh kitten, except for hosts with `Tag kitten-bypass` in ssh_config
+function ssh() {
+    if command ssh -G "$@" 2>/dev/null | grep -qx 'tag kitten-bypass'; then
+        TERM=xterm-256color command ssh "$@"
+    else
+        kitty +kitten ssh "$@"
+    fi
+}
 
 # Display $1 in terminal title.
 function set-term-title() {
@@ -184,7 +192,7 @@ function set-term-title() {
 
 # When a command is running, display it in the terminal title.
 function set-term-title-preexec() {
-    set-term-title ${(V%):-"%1d > "}$1
+    set-term-title $1${(V%):-" > %1d"}
 }
 
 # When no command is running, display the current directory in the terminal title.
