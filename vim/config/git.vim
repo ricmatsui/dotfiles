@@ -6,9 +6,9 @@
 " \gca  - git commit all
 nmap <leader>gs :topleft vertical Git<CR>
 nmap <leader>gd :Gdiff<CR>
-nmap <leader>gc :Gcommit<CR>
-nmap <leader>gp :Gpush<CR>
-nmap <leader>gca :Gcommit -a<CR>
+nmap <leader>gc :Git commit<CR>
+nmap <leader>gp :Git! push --recurse-submodules=on-demand<CR>
+nmap <leader>gca :Git commit -a<CR>
 
 " Enable syntax highlighting when diffing
 if &diff
